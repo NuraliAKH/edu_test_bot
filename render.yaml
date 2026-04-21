@@ -2,6 +2,7 @@ services:
   - type: web
     name: edu-test-bot
     env: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: python main.py
     envVars:
